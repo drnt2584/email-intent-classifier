@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# HuggingFace / Torch caches
+.cache/
+.huggingface/
+
+# ----------------------------------------------------------------
+# Real production data — KEPT OUT of the public repo
+# (the scripts fall back to ./sample_data/ if these are absent)
+# ----------------------------------------------------------------
+eclass.csv
+cleaned_eclass.csv
+updated_cleaned_eclass.csv
+final_cleaned_eclass.csv
+text_data_with_labels.csv
+textdata.csv
+zeroshot.csv
+
+# Create ML projects — reference real CSV paths, drop them
+MyTextClassifier.mlproj/
+genmclass.mlproj/
+
+# But still ship the synthetic samples
+!sample_data/*.csv

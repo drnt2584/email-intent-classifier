@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Email Intent Classifier — 13 intents, 5 architectures">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"  stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+
+  <!-- glow blobs -->
+  <circle cx="960" cy="100"  r="170" fill="url(#g1)" opacity="0.18" filter="url(#blur)"/>
+  <circle cx="1080" cy="260" r="160" fill="url(#g2)" opacity="0.18" filter="url(#blur)"/>
+
+  <!-- grid -->
+  <g opacity="0.05" stroke="#f1f5f9">
+    <path d="M0 85 H1200 M0 170 H1200 M0 255 H1200"/>
+    <path d="M150 0 V340 M300 0 V340 M450 0 V340 M600 0 V340 M750 0 V340 M900 0 V340 M1050 0 V340"/>
+  </g>
+
+  <!-- title -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#f8fafc">
+    <text x="60" y="118" font-size="52" font-weight="800" letter-spacing="-1">Email Intent Classifier</text>
+    <text x="60" y="160" font-size="20" font-weight="500" fill="#cbd5e1">13 business intents · 5 model architectures · on-device deployment</text>
+
+    <g transform="translate(60,200)" font-size="13" font-weight="700">
+      <g>
+        <rect width="130" height="32" rx="16" fill="rgba(96,165,250,0.12)" stroke="url(#g1)" stroke-width="1.5"/>
+        <text x="65" y="21" text-anchor="middle" fill="#93c5fd">TF-IDF · KMeans</text>
+      </g>
+      <g transform="translate(140,0)">
+        <rect width="170" height="32" rx="16" fill="rgba(167,139,250,0.12)" stroke="url(#g1)" stroke-width="1.5"/>
+        <text x="85" y="21" text-anchor="middle" fill="#c4b5fd">BART · zero-shot</text>
+      </g>
+      <g transform="translate(320,0)">
+        <rect width="80" height="32" rx="16" fill="rgba(52,211,153,0.12)" stroke="url(#g2)" stroke-width="1.5"/>
+        <text x="40" y="21" text-anchor="middle" fill="#6ee7b7">BERT</text>
+      </g>
+      <g transform="translate(410,0)">
+        <rect width="80" height="32" rx="16" fill="rgba(34,211,238,0.12)" stroke="url(#g2)" stroke-width="1.5"/>
+        <text x="40" y="21" text-anchor="middle" fill="#67e8f9">ELMO</text>
+      </g>
+      <g transform="translate(500,0)">
+        <rect width="120" height="32" rx="16" fill="rgba(251,191,36,0.12)" stroke="url(#g3)" stroke-width="1.5"/>
+        <text x="60" y="21" text-anchor="middle" fill="#fbbf24">MaxEntropy</text>
+      </g>
+      <g transform="translate(630,0)">
+        <rect width="120" height="32" rx="16" fill="rgba(249,115,22,0.12)" stroke="url(#g3)" stroke-width="1.5"/>
+        <text x="60" y="21" text-anchor="middle" fill="#fb923c">Core ML</text>
+      </g>
+    </g>
+
+    <text x="60" y="280" font-size="13" fill="#94a3b8">~29 K enterprise emails · scikit-learn · HuggingFace · Apple Create ML</text>
+  </g>
+
+  <!-- decorative inbox icon (right) -->
+  <g transform="translate(840,60)">
+    <!-- envelopes stack -->
+    <g opacity="0.95">
+      <g transform="translate(20,80)">
+        <rect width="260" height="60" rx="6" fill="#1e293b" stroke="#475569"/>
+        <text x="14" y="22" font-family="-apple-system" font-size="11" font-weight="700" fill="#cbd5e1">Re: Room availability next month</text>
+        <text x="14" y="44" font-family="-apple-system" font-size="10" fill="#94a3b8">→ Hotel Room Booking Enquiry</text>
+        <circle cx="240" cy="30" r="6" fill="#34d399"/>
+      </g>
+      <g transform="translate(40,60)">
+        <rect width="260" height="60" rx="6" fill="#1e293b" stroke="#475569"/>
+        <text x="14" y="22" font-family="-apple-system" font-size="11" font-weight="700" fill="#cbd5e1">Re: Forgot my password</text>
+        <text x="14" y="44" font-family="-apple-system" font-size="10" fill="#94a3b8">→ Request Password Reset</text>
+        <circle cx="240" cy="30" r="6" fill="#60a5fa"/>
+      </g>
+      <g transform="translate(60,40)">
+        <rect width="260" height="60" rx="6" fill="#1e293b" stroke="#475569"/>
+        <text x="14" y="22" font-family="-apple-system" font-size="11" font-weight="700" fill="#cbd5e1">Re: Complimentary stay enquiry</text>
+        <text x="14" y="44" font-family="-apple-system" font-size="10" fill="#94a3b8">→ Free Complimentary Room</text>
+        <circle cx="240" cy="30" r="6" fill="#fbbf24"/>
+      </g>
+      <g transform="translate(80,20)">
+        <rect width="260" height="60" rx="6" fill="#1e293b" stroke="#94a3b8"/>
+        <text x="14" y="22" font-family="-apple-system" font-size="11" font-weight="700" fill="#f1f5f9">Re: Spa &amp; gym facilities</text>
+        <text x="14" y="44" font-family="-apple-system" font-size="10" fill="#cbd5e1">→ Resort Amenities Enquiry</text>
+        <circle cx="240" cy="30" r="6" fill="#a78bfa"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0" y="336" width="1200" height="4" fill="url(#g1)"/>
+</svg>
